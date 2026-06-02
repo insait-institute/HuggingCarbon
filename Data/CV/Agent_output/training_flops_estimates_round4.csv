@@ -1,0 +1,212 @@
+Model Name,Modality,Training FLOPs (Estimated),Training FLOPs (Numeric),author,model_region,emission_factor_tco2_per_mwh
+google-bert/bert-base-cased-finetuned-mrpc,Language,≈8.6×10^19 (estimated),8.6e+19,google-bert,United States,0.3835492
+google/timesfm-2.0-500m-pytorch,Language,≈2.4×10^20 (estimated),2.4e+20,google,United States,0.3835492
+google/timesfm-1.0-200m-pytorch,Language,≈1.2×10^20 (estimated),1.2e+20,google,United States,0.3835492
+facebook/esmfold_v1,Language,≈5×10^22 (estimated),5e+22,facebook,United States,0.3835492
+facebook/esm1v_t33_650M_UR90S_3,Language,≈1.4×10^20 (estimated),1.3999999999999998e+20,facebook,United States,0.3835492
+facebook/esm1v_t33_650M_UR90S_1,Language,≈1.4×10^20 (estimated),1.3999999999999998e+20,facebook,United States,0.3835492
+facebook/esm1v_t33_650M_UR90S_5,Language,≈1.4×10^20 (estimated),1.3999999999999998e+20,facebook,United States,0.3835492
+facebook/esm1v_t33_650M_UR90S_4,Language,≈1.4×10^20 (estimated),1.3999999999999998e+20,facebook,United States,0.3835492
+facebook/esm1v_t33_650M_UR90S_2,Language,≈1.4×10^20 (estimated),1.3999999999999998e+20,facebook,United States,0.3835492
+facebook/wav2vec2-xlsr-53-phon-cv-ft,Audio,≈2×10^19 (estimated),2e+19,facebook,United States,0.3835492
+facebook/mcontriever-msmarco,Language,≈8×10^19 (estimated),8e+19,facebook,United States,0.3835492
+microsoft/renderformer-v1-base,Vision,≈1×10^19 (estimated),1e+19,microsoft,United States,0.3835492
+microsoft/mpnet-base,Language,≈1×10^20 (estimated),1e+20,microsoft,United States,0.3835492
+microsoft/CodeGPT-small-py,Language,≈6×10^18 (estimated),6e+18,microsoft,United States,0.3835492
+autogluon/mitra-regressor,Language,≈1×10^18 (estimated),1e+18,autogluon,United States,0.3835492
+autogluon/tabpfn-mix-1.0-classifier,Language,≈1×10^15 (estimated),1000000000000000.0,autogluon,United States,0.3835492
+autogluon/mitra-classifier,Language,≈1×10^18 (estimated),1e+18,autogluon,United States,0.3835492
+jinaai/jina-embeddings-v3,Language,≈5×10^19 (estimated),5e+19,jinaai,Germany,0.34413992
+intfloat/multilingual-e5-small,Language,≈1×10^19 (estimated),1e+19,intfloat,Unknown,0.445
+sshleifer/tiny-marian-en-de,Language,≈1×10^17 (estimated),1e+17,sshleifer,Unknown,0.445
+sshleifer/tiny-gpt2,Language,≈5×10^16 (estimated),5e+16,sshleifer,Unknown,0.445
+sshleifer/tiny-distilbert-base-cased-distilled-squad,Language,≈1×10^16 (estimated),1e+16,sshleifer,Unknown,0.445
+sshleifer/tiny-distilbert-base-cased,Language,≈1×10^16 (estimated),1e+16,sshleifer,Unknown,0.445
+sshleifer/tiny-mbart,Language,≈1×10^17 (estimated),1e+17,sshleifer,Unknown,0.445
+sshleifer/tiny-distilroberta-base,Language,≈1×10^16 (estimated),1e+16,sshleifer,Unknown,0.445
+Salesforce/moirai-moe-1.0-R-base,Language,≈1.5×10^19 (estimated),1.5e+19,salesforce,United States,0.3835492
+Salesforce/moirai-1.1-R-small,Language,≈2×10^18 (estimated),2e+18,salesforce,United States,0.3835492
+Salesforce/moirai-moe-1.0-R-small,Language,≈5×10^17 (estimated),5e+17,salesforce,United States,0.3835492
+Salesforce/moirai-1.1-R-base,Language,≈1.5×10^19 (estimated),1.5e+19,salesforce,United States,0.3835492
+Salesforce/moirai-1.1-R-large,Language,≈5×10^19 (estimated),5e+19,salesforce,United States,0.3835492
+Salesforce/moirai-1.0-R-small,Language,≈2×10^18 (estimated),2e+18,salesforce,United States,0.3835492
+Salesforce/moirai-1.0-R-large,Language,≈5×10^19 (estimated),5e+19,salesforce,United States,0.3835492
+Salesforce/moirai-1.0-R-base,Language,≈1.5×10^19 (estimated),1.5e+19,salesforce,United States,0.3835492
+nomic-ai/modernbert-embed-base,Language,≈8×10^19 (estimated),8e+19,nomic-ai,United States,0.3835492
+lpiccinelli/unik3d-vits,Audio,≈1×10^19 (estimated),1e+19,lpiccinelli,Unknown,0.445
+dbmdz/bert-large-cased-finetuned-conll03-english,Language,≈2.6×10^20 (estimated),2.6e+20,dbmdz,Unknown,0.445
+dbmdz/bert-base-cased-finetuned-conll03-english,Language,≈8.6×10^19 (estimated),8.6e+19,dbmdz,Unknown,0.445
+dbmdz/electra-large-discriminator-finetuned-conll03-english,Language,≈2×10^20 (estimated),2e+20,dbmdz,Unknown,0.445
+ibm-granite/granite-timeseries-ttm-r1,Language,≈1×10^17 (estimated),1e+17,ibm-granite,United States,0.3835492
+ibm-granite/granite-timeseries-ttm-r2,Language,≈1×10^17 (estimated),1e+17,ibm-granite,United States,0.3835492
+ibm-granite/granite-embedding-30m-english,Language,≈2×10^18 (estimated),2e+18,ibm-granite,United States,0.3835492
+ibm-granite/granite-embedding-278m-multilingual,Language,≈5×10^20 (estimated),5e+20,ibm-granite,United States,0.3835492
+ibm-granite/granite-embedding-125m-english,Language,≈3×10^19 (estimated),3e+19,ibm-granite,United States,0.3835492
+ibm-granite/granite-timeseries-tspulse-r1,Language,≈1×10^17 (estimated),1e+17,ibm-granite,United States,0.3835492
+ibm-granite/granite-embedding-107m-multilingual,Language,≈1×10^19 (estimated),1e+19,ibm-granite,United States,0.3835492
+Maple728/TimeMoE-50M,Language,≈5×10^18 (estimated),5e+18,maple728,Unknown,0.445
+rhasspy/faster-whisper-base-int8,Audio,≈5×10^19 (estimated),5e+19,rhasspy,Unknown,0.445
+YituTech/conv-bert-base,Language,≈8×10^19 (estimated),8e+19,yitutech,Unknown,0.445
+pysentimiento/bert-it-sentiment,Language,≈8×10^19 (estimated),8e+19,pysentimiento,Unknown,0.445
+pysentimiento/bert-it-hate-speech,Language,≈8×10^19 (estimated),8e+19,pysentimiento,Unknown,0.445
+pysentimiento/bert-it-emotion,Language,≈8×10^19 (estimated),8e+19,pysentimiento,Unknown,0.445
+dmis-lab/biobert-v1.1,Language,≈9×10^19 (estimated),9e+19,dmis-lab,Unknown,0.445
+dmis-lab/biobert-base-cased-v1.1,Language,≈9×10^19 (estimated),9e+19,dmis-lab,Unknown,0.445
+dmis-lab/biobert-base-cased-v1.2,Language,≈9×10^19 (estimated),9e+19,dmis-lab,Unknown,0.445
+dmis-lab/biobert-large-cased-v1.1,Language,≈3×10^20 (estimated),3e+20,dmis-lab,Unknown,0.445
+bigscience/T0,Language,≈2×10^21 (estimated),2e+21,bigscience,France,0.044179085
+cahya/xlm-roberta-base-indonesian-NER,Language,≈5×10^20 (estimated),5e+20,cahya,Unknown,0.445
+SpanBERT/spanbert-large-cased,Language,≈2.6×10^20 (estimated),2.6e+20,spanbert,United States,0.3835492
+SpanBERT/spanbert-base-cased,Language,≈8.6×10^19 (estimated),8.6e+19,spanbert,United States,0.3835492
+lllyasviel/FramePackI2V_HY,Vision,≈1×10^19 (estimated),1e+19,lllyasviel,China,0.5595517
+lllyasviel/FramePack_F1_I2V_HY_20250503,Vision,≈1×10^19 (estimated),1e+19,lllyasviel,China,0.5595517
+mrm8488/t5-small-finetuned-common_gen,Language,≈1.2×10^19 (estimated),1.2e+19,mrm8488,Unknown,0.445
+tezuesh/diarization,Audio,≈1×10^17 (estimated),1e+17,tezuesh,Unknown,0.445
+tezuesh/overlapped-speech-detection,Audio,≈1×10^17 (estimated),1e+17,tezuesh,Unknown,0.445
+tezuesh/segmentation,Audio,≈1×10^17 (estimated),1e+17,tezuesh,Unknown,0.445
+monologg/koelectra-small-v2-distilled-korquad-384,Language,≈2×10^18 (estimated),2e+18,monologg,Unknown,0.445
+monologg/koelectra-base-v3-naver-ner,Language,≈1×10^19 (estimated),1e+19,monologg,Unknown,0.445
+monologg/koelectra-base-v3-finetuned-korquad,Language,≈1×10^19 (estimated),1e+19,monologg,Unknown,0.445
+monologg/bert-base-cased-goemotions-original,Language,≈8.6×10^19 (estimated),8.6e+19,monologg,Unknown,0.445
+monologg/koelectra-small-v3-discriminator,Language,≈2×10^18 (estimated),2e+18,monologg,Unknown,0.445
+ibm-research/ttm-research-r2,Language,≈1×10^17 (estimated),1e+17,ibm-research,United States,0.3835492
+ibm-research/test-patchtst,Language,<1×10^17 (estimated),1e+17,ibm-research,United States,0.3835492
+ibm-research/test-patchtsmixer,Language,<1×10^17 (estimated),1e+17,ibm-research,United States,0.3835492
+DeepChem/ChemBERTa-77M-MTR,Language,≈1×10^18 (estimated),1e+18,deepchem,United States,0.3835492
+DeepChem/ChemBERTa-77M-MLM,Language,≈1×10^18 (estimated),1e+18,deepchem,United States,0.3835492
+AutonLab/MOMENT-1-large,Language,≈5×10^19 (estimated),5e+19,autonlab,United States,0.3835492
+AutonLab/MOMENT-1-base,Language,≈1.5×10^19 (estimated),1.5e+19,autonlab,United States,0.3835492
+AutonLab/MOMENT-1-small,Language,≈3×10^18 (estimated),3e+18,autonlab,United States,0.3835492
+EleutherAI/pythia-14m,Language,≈2.5×10^19 (estimated),2.5e+19,eleutherai,United States,0.3835492
+EleutherAI/pythia-31m,Language,≈5.6×10^19 (estimated),5.6e+19,eleutherai,United States,0.3835492
+EleutherAI/enformer-official-rough,Language,≈1×10^20 (estimated),1e+20,eleutherai,United States,0.3835492
+mesolitica/sentiment-analysis-nanot5-small-malaysian-cased,Language,≈1×10^18 (estimated),1e+18,mesolitica,Unknown,0.445
+anton-l/wav2vec2-random-tiny-classifier,Audio,≈1×10^17 (estimated),1e+17,anton-l,Unknown,0.445
+NX-AI/TiRex,Language,≈3×10^18 (estimated),3e+18,nx-ai,Unknown,0.445
+Datadog/Toto-Open-Base-1.0,Language,≈1×10^20 (estimated),1e+20,datadog,Unknown,0.445
+Efficient-Large-Model/NVILA-Lite-2B,Multimodal,≈2×10^21 (estimated),2e+21,efficient-large-model,Unknown,0.445
+camenduru/AnimateDiff,Multimodal,≈1×10^20 (estimated),1e+20,camenduru,Unknown,0.445
+princeton-nlp/sup-simcse-bert-base-uncased,Language,≈8.6×10^19 (estimated),8.6e+19,princeton-nlp,United States,0.3835492
+princeton-nlp/sup-simcse-roberta-base,Language,≈1×10^20 (estimated),1e+20,princeton-nlp,United States,0.3835492
+koheiduck/bert-japanese-finetuned-sentiment,Language,≈8×10^19 (estimated),8e+19,koheiduck,Unknown,0.445
+abhinand/MedEmbed-large-v0.1,Language,≈3×10^20 (estimated),3e+20,abhinand,Unknown,0.445
+Isi99999/Wan2.2BasedModels,Multimodal,≈1×10^20 (estimated),1e+20,isi99999,Unknown,0.445
+Isi99999/Wan2.1BasedModels,Multimodal,≈1×10^20 (estimated),1e+20,isi99999,Unknown,0.445
+Isi99999/Upscalers,Vision,≈1×10^19 (estimated),1e+19,isi99999,Unknown,0.445
+pparasurama/raceBERT-ethnicity,Language,≈8.6×10^19 (estimated),8.6e+19,pparasurama,Unknown,0.445
+Prior-Labs/TabPFN-v2-reg,Language,≈1×10^15 (estimated),1000000000000000.0,prior-labs,Unknown,0.445
+Prior-Labs/TabPFN-v2-clf,Language,≈1×10^15 (estimated),1000000000000000.0,prior-labs,Unknown,0.445
+jyoung105/vitmatte,Vision,≈1×10^19 (estimated),1e+19,jyoung105,Unknown,0.445
+circulus/koelectra-emotion-v1,Language,≈1×10^19 (estimated),1e+19,circulus,Unknown,0.445
+circulus/koelectra-polite-v1,Language,≈1×10^19 (estimated),1e+19,circulus,Unknown,0.445
+circulus/koelectra-act-v1,Language,≈1×10^19 (estimated),1e+19,circulus,Unknown,0.445
+circulus/koelectra-ethics-v1,Language,≈1×10^19 (estimated),1e+19,circulus,Unknown,0.445
+circulus/kobart-letter-v1,Language,≈1×10^19 (estimated),1e+19,circulus,Unknown,0.445
+circulus/kobart-copywrite-v1,Language,≈1×10^19 (estimated),1e+19,circulus,Unknown,0.445
+circulus/koelectra-dialect-v1,Language,≈1×10^19 (estimated),1e+19,circulus,Unknown,0.445
+circulus/kobart-trans-dialect-v2,Language,≈1×10^19 (estimated),1e+19,circulus,Unknown,0.445
+circulus/kobart-trans-formal-v2,Language,≈1×10^19 (estimated),1e+19,circulus,Unknown,0.445
+circulus/kobart-trans-informal-v2,Language,≈1×10^19 (estimated),1e+19,circulus,Unknown,0.445
+circulus/kobart-chat-all-v2,Language,≈1×10^19 (estimated),1e+19,circulus,Unknown,0.445
+circulus/kobart-trans-polite-v2,Language,≈1×10^19 (estimated),1e+19,circulus,Unknown,0.445
+circulus/koelectra-sentiment-v1,Language,≈1×10^19 (estimated),1e+19,circulus,Unknown,0.445
+circulus/koelectra-wellness-v1,Language,≈1×10^19 (estimated),1e+19,circulus,Unknown,0.445
+circulus/kobart-correct-v1,Language,≈1×10^19 (estimated),1e+19,circulus,Unknown,0.445
+circulus/kobart-trans-standard-v2,Language,≈1×10^19 (estimated),1e+19,circulus,Unknown,0.445
+yuhuili/EAGLE-LLaMA3-Instruct-8B,Language,≈4×10^22 (estimated),4e+22,yuhuili,Unknown,0.445
+Aitrepreneur/FLX,Language,≈1×10^20 (estimated),1e+20,aitrepreneur,Unknown,0.445
+Anzhc/Anzhcs-VAEs,Vision,≈1×10^19 (estimated),1e+19,anzhc,Unknown,0.445
+textattack/bert-base-uncased-SST-2,Language,≈8.6×10^19 (estimated),8.6e+19,textattack,Unknown,0.445
+textattack/bert-base-uncased-MNLI,Language,≈8.6×10^19 (estimated),8.6e+19,textattack,Unknown,0.445
+textattack/bert-base-uncased-CoLA,Language,≈8.6×10^19 (estimated),8.6e+19,textattack,Unknown,0.445
+textattack/bert-base-uncased-snli,Language,≈8.6×10^19 (estimated),8.6e+19,textattack,Unknown,0.445
+rachen/matscibert-squad-accelerate,Language,≈8.6×10^19 (estimated),8.6e+19,rachen,Unknown,0.445
+fazahmz/nps-tag-classifier,Language,≈8×10^19 (estimated),8e+19,fazahmz,Unknown,0.445
+nboost/pt-tinybert-msmarco,Language,≈5×10^17 (estimated),5e+17,nboost,Unknown,0.445
+Yuxihenry/SpatialTrackerV2_Front,Vision,≈1×10^19 (estimated),1e+19,yuxihenry,Unknown,0.445
+Yuxihenry/SpatialTrackerV2-Offline,Vision,≈1×10^19 (estimated),1e+19,yuxihenry,Unknown,0.445
+johahi/borzoi-replicate-0,Language,≈3×10^21 (estimated),3e+21,johahi,Unknown,0.445
+johahi/flashzoi-replicate-0,Language,≈3×10^21 (estimated),3e+21,johahi,Unknown,0.445
+dantedgp/SpySeer-8M,Language,≈1×10^18 (estimated),1e+18,dantedgp,Unknown,0.445
+robertauny/Model,Language,≈8×10^19 (estimated),8e+19,robertauny,Unknown,0.445
+lym00/Wan2.2_T2V_A14B_VACE-test,Multimodal,≈1×10^21 (estimated),1e+21,lym00,Unknown,0.445
+digit82/kobart-summarization,Language,≈8×10^19 (estimated),8e+19,digit82,Unknown,0.445
+tylermaister/SkyrimLikeVoices,Audio,≈1×10^19 (estimated),1e+19,tylermaister,Unknown,0.445
+christian-pinto/Prithvi-EO-2.0-300M-TL-VLLM,Vision,≈4×10^20 (estimated),4e+20,christian-pinto,Unknown,0.445
+sudo-ai/zero123plus-v1.2,Multimodal,≈1×10^20 (estimated),1e+20,sudo-ai,Unknown,0.445
+NlpHUST/vi-electra-small,Language,≈2×10^18 (estimated),2e+18,nlphust,Unknown,0.445
+xaynetwork/NoxtuaCompliance,Language,≈8×10^19 (estimated),8e+19,xaynetwork,Unknown,0.445
+jilijeanlouis/gliner_largev2,Language,≈1×10^20 (estimated),1e+20,jilijeanlouis,Unknown,0.445
+jilijeanlouis/gliner_multi,Multimodal,≈1×10^20 (estimated),1e+20,jilijeanlouis,Unknown,0.445
+robertgshaw2/TinyLlama-1.1B-Chat-v1.0-g128-marlin,Language,≈5×10^21 (estimated),5e+21,robertgshaw2,Unknown,0.445
+l-yohai/bigbird-roberta-base-mnli,Language,≈8×10^19 (estimated),8e+19,l-yohai,Unknown,0.445
+NeelNanda/SoLU_2L512W_C4_Code,Language,≈1×10^19 (estimated),1e+19,neelnanda,Unknown,0.445
+willcb/Qwen2.5-0.5B-Reverse-SFT,Language,≈3×10^20 (estimated),3e+20,willcb,Unknown,0.445
+sergeyzh/rubert-tiny-turbo,Language,≈5×10^17 (estimated),5e+17,sergeyzh,Unknown,0.445
+mlsa-iai-msu-lab/sci-rus-tiny3,Language,≈5×10^17 (estimated),5e+17,mlsa-iai-msu-lab,Unknown,0.445
+rasa/LaBSE,Language,≈5×10^20 (estimated),5e+20,rasa,Germany,0.34413992
+hpcai-tech/OpenSora-STDiT-v3,Multimodal,≈1×10^20 (estimated),1e+20,hpcai-tech,Unknown,0.445
+contemmcm/gpt2_nasdaq_roi,Language,≈6×10^18 (estimated),6e+18,contemmcm,Unknown,0.445
+ixa-ehu/SciBERT-SQuAD-QuAC,Language,≈8.6×10^19 (estimated),8.6e+19,ixa-ehu,Unknown,0.445
+DeepFloyd/t5-v1_1-xxl,Language,≈2×10^21 (estimated),2e+21,deepfloyd,United Kingdom,0.21089114
+OpenPipe/PII-Redact-Name,Language,≈8×10^19 (estimated),8e+19,openpipe,United States,0.3835492
+OpenPipe/PII-Redact-General,Language,≈8×10^19 (estimated),8e+19,openpipe,United States,0.3835492
+mujerry/dstrbtd-repo,Language,≈1×10^20 (estimated),1e+20,mujerry,Unknown,0.445
+jxm/vec2text__openai_ada002__msmarco__msl128__hypothesizer,Language,≈1×10^20 (estimated),1e+20,jxm,Unknown,0.445
+jxm/vec2text__openai_ada002__msmarco__msl128__corrector,Language,≈1×10^20 (estimated),1e+20,jxm,Unknown,0.445
+Shitao/OmniGen-v1-diffusers,Multimodal,≈1×10^20 (estimated),1e+20,shitao,Unknown,0.445
+adakajuan/adakajuan,Language,≈8×10^19 (estimated),8e+19,adakajuan,Unknown,0.445
+BabyLM-community/babylm-baseline-10m-gpt-bert-causal-focus,Language,≈5×10^18 (estimated),5e+18,babylm-community,Unknown,0.445
+neggles/animatediff-modules,Multimodal,≈1×10^20 (estimated),1e+20,neggles,Unknown,0.445
+gajosep/gajosep,Language,≈8×10^19 (estimated),8e+19,gajosep,Unknown,0.445
+alphateach/Affine-0000000,Language,≈1×10^17 (estimated),1e+17,alphateach,Unknown,0.445
+alphateach/Affine-0000001,Language,≈1×10^17 (estimated),1e+17,alphateach,Unknown,0.445
+unrented5443/sn38-v4-1-3,Language,≈1×10^20 (estimated),1e+20,unrented5443,Unknown,0.445
+gurase/gurase,Language,≈8×10^19 (estimated),8e+19,gurase,Unknown,0.445
+ModelCloud/Qwen1.5-1.8B-Chat-GPTQ-4bits-dynamic-cfg-with-lm_head-symTrue,Language,≈9×10^21 (estimated),9e+21,modelcloud,Unknown,0.445
+ModelCloud/Qwen1.5-1.8B-Chat-GPTQ-4bits-dynamic-cfg-with-lm_head-symFalse,Language,≈9×10^21 (estimated),9e+21,modelcloud,Unknown,0.445
+maayanlab/gsfm,Language,≈8×10^19 (estimated),8e+19,maayanlab,Unknown,0.445
+Ham2363/HM1,Language,≈8×10^19 (estimated),8e+19,ham2363,Unknown,0.445
+Purfview/faster-whisper-large-v3-turbo,Audio,≈1.1×10^21 (estimated),1.1e+21,purfview,Unknown,0.445
+charsiu/g2p_multilingual_byT5_small_100,Language,≈1×10^19 (estimated),1e+19,charsiu,Unknown,0.445
+charsiu/en_w2v2_fc_10ms,Audio,≈1×10^18 (estimated),1e+18,charsiu,Unknown,0.445
+telosnex/fllama,Language,≈5×10^21 (estimated),5e+21,telosnex,Unknown,0.445
+ilgee/gemma-3-text-4b-it,Language,≈2×10^22 (estimated),2e+22,ilgee,Unknown,0.445
+uclanlp/plbart-base,Language,≈8×10^19 (estimated),8e+19,uclanlp,Unknown,0.445
+uclanlp/plbart-java-cs,Language,≈8×10^19 (estimated),8e+19,uclanlp,Unknown,0.445
+clefourrier/graphormer-base-pcqm4mv2,Language,≈8×10^19 (estimated),8e+19,clefourrier,Unknown,0.445
+furiosa-ai/mlperf-gpt-j-6b,Language,≈5×10^21 (estimated),5e+21,furiosa-ai,Unknown,0.445
+wangqia0309/Captain-Eris_Violet-V0.420-12B-FP8-KV,Language,≈1×10^22 (estimated),1e+22,wangqia0309,Unknown,0.445
+Marshall88GB/crypto-transformers-model_15m,Language,≈2.5×10^19 (estimated),2.5e+19,marshall88gb,Unknown,0.445
+1038lab/RMBG-2.0,Vision,≈5×10^18 (estimated),5e+18,1038lab,Unknown,0.445
+SKaup/code_t5_small_optimized_secured,Language,≈1×10^19 (estimated),1e+19,skaup,Unknown,0.445
+Alevxis/wakewordcova,Audio,≈1×10^18 (estimated),1e+18,alevxis,Unknown,0.445
+edbeeching/decision-transformer-gym-hopper-medium,Language,≈1×10^19 (estimated),1e+19,edbeeching,Unknown,0.445
+farookahmedalishaik/intent-bert,Language,≈8×10^19 (estimated),8e+19,farookahmedalishaik,Unknown,0.445
+KotaroKinoshita/yomitoku-text-recognizer-parseq-open-beta,Vision,≈1×10^19 (estimated),1e+19,kotarokinoshita,Unknown,0.445
+AIforGreat/TrashClassification,Vision,≈1×10^18 (estimated),1e+18,aiforgreat,Unknown,0.445
+vectorlessspace/deberta-v3-base-e4,Language,≈8×10^19 (estimated),8e+19,vectorlessspace,Unknown,0.445
+smilegate-ai/kor_unsmile,Language,≈8×10^19 (estimated),8e+19,smilegate-ai,Unknown,0.445
+Stable-X/stable-normal-v0-1,Multimodal,≈1×10^20 (estimated),1e+20,stable-x,Unknown,0.445
+Claudiusvs/specter2-proximity-merged,Language,≈8×10^19 (estimated),8e+19,claudiusvs,Unknown,0.445
+paris-noah/Mantis-8M,Language,≈2×10^19 (estimated),2e+19,paris-noah,Unknown,0.445
+xaura/Affine-479jg7j,Language,≈1×10^17 (estimated),1e+17,xaura,Unknown,0.445
+morgendave/EAGLE-Llama-4-Scout-17B-16E-Instruct,Language,≈8×10^22 (estimated),8e+22,morgendave,Unknown,0.445
+trl-lib/pythia-1b-deduped-tldr-sft,Language,≈2×10^21 (estimated),2e+21,trl-lib,Unknown,0.445
+ModelsLab/rm-ckpts,Language,≈2×10^20 (estimated),2e+20,modelslab,Unknown,0.445
+ericyu/minenetcd-upernet-Swin-Diff-T-Pretrained-ChannelMixing-Dropout,Vision,≈1×10^19 (estimated),1e+19,ericyu,Unknown,0.445
+violetgti/vaio,Language,≈1×10^20 (estimated),1e+20,violetgti,Unknown,0.445
+okaris/zoe-depth-controlnet-xl,Vision,≈1×10^19 (estimated),1e+19,okaris,Unknown,0.445
+okaris/face-controlnet-xl,Vision,≈1×10^19 (estimated),1e+19,okaris,Unknown,0.445
+ZHLiu627/verl_agent_webshop-new-GRPO-kl-0.01-Llama-3.1-8B-Instruct-start-20step,Language,≈4×10^22 (estimated),4e+22,zhliu627,Unknown,0.445
+shunk031/aesthetics-predictor-v1-vit-large-patch14,Vision,≈1×10^20 (estimated),1e+20,shunk031,Unknown,0.445
+unc-nlp/lxmert-vqa-uncased,Multimodal,≈1×10^20 (estimated),1e+20,unc-nlp,Unknown,0.445
+unc-nlp/lxmert-base-uncased,Multimodal,≈1×10^20 (estimated),1e+20,unc-nlp,Unknown,0.445
+spbwawerma/boba,Language,≈8×10^19 (estimated),8e+19,spbwawerma,Unknown,0.445
+comfyanonymous/hunyuan_dit_comfyui,Multimodal,≈1×10^20 (estimated),1e+20,comfyanonymous,Unknown,0.445
+zofinka/tiny-open-clip-model,Multimodal,≈1×10^17 (estimated),1e+17,zofinka,Unknown,0.445
+ll-13/SkySenseGPT-7B-CLIP-ViT,Multimodal,≈4×10^22 (estimated),4e+22,ll-13,Unknown,0.445
+elozano/bert-base-cased-news-category,Language,≈8.6×10^19 (estimated),8.6e+19,elozano,Unknown,0.445
+PeterJinGo/SearchR1-nq_hotpotqa_train-qwen2.5-7b-em-ppo,Language,≈4×10^22 (estimated),4e+22,peterjingo,Unknown,0.445
+giguan/giguan,Language,≈1×10^20 (estimated),1e+20,giguan,Unknown,0.445
+seeklhy/OmniSQL-7B,Language,≈4×10^22 (estimated),4e+22,seeklhy,Unknown,0.445
