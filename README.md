@@ -1,7 +1,7 @@
 # <img src="assets/hugging-face-logo.jpg" alt="Hugging Face logo" width="40"> HuggingCarbon
 
 [![Paper](https://img.shields.io/badge/Paper-arXiv-red)](https://arxiv.org/abs/2605.01549)
-[![Website](https://img.shields.io/badge/Project-Website-brightgreen)](https://insait-institute.github.io/HuggingCarbon-Website/)
+[![Website](https://img.shields.io/badge/Project-Website-brightgreen)](https://huggingcarbon.insait.ai/)
 [![ICML 2026](https://img.shields.io/badge/Accepted-ICML%202026-blue)](https://icml.cc/)
 [![Nebius Science Award](https://img.shields.io/badge/Nebius-Papers%20That%20Matter-purple)](https://nebius.science/stories/icml-papers-that-matter)
 [![Python](https://img.shields.io/badge/Python-3.9%2B-blue)]()
@@ -18,7 +18,7 @@ This repository contains a Jupyter notebook-based research pipeline to illustrat
   <img src="assets/concept_new.png" alt="concept figure" width="950">
 </p>
 
-🚀 **August 2026: The official [Hugging Carbon website](https://insait-institute.github.io/HuggingCarbon-Website/) is now live!** 🚀
+🚀 **August 2026: The official [Hugging Carbon website](https://huggingcarbon.insait.ai/) is now live!** 🚀
 
 🎉 **July 2026: Hugging Carbon is selected among [ICML 2026 Papers That Matter](https://nebius.science/stories/icml-papers-that-matter) by Nebius Science.** 🎉
 
